@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "workloom.product/v1",
+  "productId": "workloom-growth-orca",
+  "role": "industry",
+  "displayName": "WorkLoom Growth ORCA",
+  "packageName": "workloom-growth-orca",
+  "repository": "geniusdapeng-collab/workloom-growth-orca",
+  "defaultBundle": "geo-growth",
+  "demoWorkspaceSlug": "geo-growth",
+  "demoMemberNo": "MEM-G01",
+  "release": {
+    "appId": "com.geniusdapeng.workloomgrowth.orca",
+    "channel": "stable",
+    "artifactPrefix": "WorkLoom Growth ORCA",
+    "website": "apps/site"
+  },
+  "desktop": {
+    "portOffset": 833
+  },
+  "clients": {
+    "bPc": {
+      "enabled": true,
+      "entry": "apps/web"
+    },
+    "bMobile": {
+      "enabled": true,
+      "entry": "apps/webb"
+    },
+    "cMobile": {
+      "enabled": true,
+      "entry": "apps/webc"
+    }
+  }
+}
